@@ -2,7 +2,7 @@
 
 Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-**[Unduh DriverSanFrancisco-v1.0.0.apk](DriverSanFrancisco-v1.0.0.apk)** · Android 5.0 ke atas
+**[Unduh DriverSanFrancisco-v1.0.0.apk](../../releases)** · Android 5.0 ke atas
 
 Driver San Francisco (Gameloft) — game balapan Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
 
